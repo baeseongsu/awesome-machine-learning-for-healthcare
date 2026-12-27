@@ -49,6 +49,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 **2026**
 - [Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care](https://arxiv.org/abs/2606.31036) | NeurIPS, 2026 | [Code](https://github.com/roychowdhuryresearch/Manana)
+- [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://arxiv.org/abs/2608.14015) | arXiv, 2026/08
 
 ## Synthetic Data Generation
 
