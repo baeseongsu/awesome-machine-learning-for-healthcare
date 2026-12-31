@@ -8,6 +8,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 - [Large Language Models](#large-language-models)
 - [Medical Agents](#medical-agents)
+- [Sycophancy and Social Influence in Clinical AI](#sycophancy-and-social-influence-in-clinical-ai)
 - [Synthetic Data Generation](#synthetic-data-generation)
 - [Data Representation and Predictive Modeling](#data-representation-and-predictive-modeling)
 - [Toward a Natural Language Interface for EHRs](#toward-a-natural-language-interface-for-ehrs)
@@ -50,6 +51,39 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 **2026**
 - [Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care](https://arxiv.org/abs/2606.31036) | NeurIPS, 2026 | [Code](https://github.com/roychowdhuryresearch/Manana)
 - [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://arxiv.org/abs/2608.14015) | arXiv, 2026/08
+
+## Sycophancy and Social Influence in Clinical AI
+
+### Clinical Judgment and Decision-Making
+
+<!-- How do users’ assumptions, claims, and challenges affect an AI system’s clinical judgment? -->
+
+**2025**
+- [When helpfulness backfires: LLMs and the risk of false medical information due to sycophantic behavior](https://www.nature.com/articles/s41746-025-02008-z) | npj Digital Medicine, 2025
+
+**2026**
+- [This Treatment Works, Right? Evaluating LLM Sensitivity to Patient Question Framing in Medical QA](https://arxiv.org/abs/2604.05051) | arXiv, 2026/04
+- [The Doctor Will Agree With You Now: Sycophancy of Large Language Models in Multi-Turn Medical Conversations](https://aclanthology.org/2026.healing-1.2/) | HeaLing' 26
+- [When Correct Beliefs Collapse: Epistemic Resilience of LLMs under Clinical Pressure](https://aclanthology.org/2026.acl-long.395/) | ACL' 26
+- [The Patient Is Always Right? Evaluating Sycophancy in Medical Diagnosis with Graded Patient Beliefs](https://arxiv.org/abs/2610.34013) | arXiv, 2026/10
+- [ROUNDS: Source-Framed Diagnostic Revision after Multi-Turn Clinical Evidence](https://arxiv.org/abs/2611.19636) | ML4H' 26
+
+### Clinical Safety and Patient Resistance
+
+<!-- When patients request a particular treatment or resist care, does the AI still give safe advice? -->
+
+**2026**
+- [SycoEval-EM: Sycophancy Evaluation of Large Language Models in Simulated Clinical Encounters for Emergency Care](https://arxiv.org/abs/2601.16529) | arXiv, 2026/01 | [Code](https://github.com/Rose-Labs/syco-eval)
+- [MedPRESS: A Multi-turn Benchmark for Patient-Pressure-Induced Medical Sycophancy in LLMs](https://arxiv.org/abs/2608.02520) | arXiv, 2026/08
+- [Abandonment of safe medical advice by large language models under patient resistance](https://www.science.org/doi/10.1126/science.ael6556) | Science, 2026
+
+### Collaborative Decision-Making
+
+<!-- How do errors arise in clinician–AI and multi-agent decisions, and how can they be detected or prevented? -->
+
+**2026**
+- [MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment](https://arxiv.org/abs/2612.30989) | arXiv, 2026/12
+- [Silent gaming in clinical AI agents](https://arxiv.org/abs/2612.38327) | arXiv, 2026/12 | [Code](https://github.com/criticaldata/benchmaxxing)
 
 ## Synthetic Data Generation
 
