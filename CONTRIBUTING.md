@@ -17,17 +17,22 @@ alone. Keep the canonical venue and its publication year in the citation.
 
 ## Year groups
 
-The README uses a rolling three-year window. For calendar year `Y`, show
+The README uses a rolling three-year window. For calendar year `Y`, keep
 separate groups for `Y - 2`, `Y - 1`, and `Y`, and consolidate all earlier
 papers under `Through Y - 3`. Omit groups that contain no papers.
 
-For the 2027 update, use these groups where papers are available.
+Use HTML comments to mark year groups in the README source. Put each marker
+on its own line directly above the first paper in the group. Indent the
+marker by two spaces and leave no blank line between groups so each topic
+renders as one continuous list. Keep publication years visible in citations.
 
-```text
-**Through 2024**
-**2025**
-**2026**
-**2027**
+The 2027 window uses these markers.
+
+```markdown
+  <!-- Through 2024 -->
+  <!-- 2025 -->
+  <!-- 2026 -->
+  <!-- 2027 -->
 ```
 
 At the first maintenance update each calendar year, move the oldest separate
