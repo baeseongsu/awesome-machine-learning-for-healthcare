@@ -19,12 +19,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Large Language Models
 
-**Through 2023**
+**Through 2024**
 - [MedMCQA: A Large-scale Multi-Subject Multi-Choice Dataset for Medical domain Question Answering](https://proceedings.mlr.press/v174/pal22a.html) | CHIL' 22
 - [Med-HALT: Medical Domain Hallucination Test for Large Language Models](https://aclanthology.org/2023.conll-1.21/) | CoNLL' 23
 - [MEDITRON-70B: Scaling Medical Pretraining for Large Language Models](https://arxiv.org/abs/2311.16079) | arXiv, 2023/11
-
-**2024**
 - [Health-LLM: Large Language Models for Health Prediction via Wearable Sensor Data](https://proceedings.mlr.press/v248/kim24b.html) | CHIL' 24
 - [K-QA: A Real-World Medical Q&A Benchmark](https://aclanthology.org/2024.bionlp-1.22/) | BioNLP' 24
 - [Small language models learn enhanced reasoning skills from medical textbooks](https://www.nature.com/articles/s41746-025-01653-8) | npj Digital Medicine, 2025
@@ -33,10 +31,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Medical Agents
 
-**Through 2023**
+**Through 2024**
 - [MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning](https://aclanthology.org/2024.findings-acl.33/) | Findings of ACL' 24
-
-**2024**
 - [AI Hospital: Benchmarking Large Language Models in a Multi-agent Medical Interaction Simulator](https://aclanthology.org/2025.coling-main.680/) | COLING' 25
 - [AgentMD: Empowering language agents for risk prediction with large-scale clinical tool learning](https://www.nature.com/articles/s41467-025-64430-x) | Nature Communications, 2025
 - [MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making](https://proceedings.neurips.cc/paper_files/paper/2024/hash/90d1fc07f46e31387978b88e7e057a31-Abstract-Conference.html) | NeurIPS' 24
@@ -87,7 +83,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Synthetic Data Generation
 
-**Through 2023**
+**Through 2024**
 - [Data-driven approach for creating synthetic electronic medical records](https://doi.org/10.1186/1472-6947-10-59) | BMC Medical Informatics and Decision Making, 2010
 - [Generating Multi-label Discrete Patient Records using Generative Adversarial Networks](https://proceedings.mlr.press/v68/choi17a.html) | MLHC' 17
 - [EHRDiff: Exploring Realistic EHR Synthesis with Diffusion Models](https://openreview.net/forum?id=DIGkJhGeqi) | TMLR, 2024
@@ -97,21 +93,17 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Data Representation and Predictive Modeling
 
-**Through 2023**
+**Through 2024**
 - [GenHPF: General Healthcare Predictive Framework for Multi-Task Multi-Source Learning](https://doi.org/10.1109/JBHI.2023.3327951) | IEEE JBHI, 2024
-
-**2024**
 - [REALM: RAG-Driven Enhancement of Multimodal Electronic Health Records Analysis via Large Language Models](https://arxiv.org/abs/2402.07016) | arXiv, 2024/02
 - [EMERGE: Enhancing Multimodal Electronic Health Records Predictive Modeling with Retrieval-Augmented Generation](https://doi.org/10.1145/3627673.3679582) | CIKM' 24
 - [EHRmonize: A Framework for Medical Concept Abstraction from Electronic Health Records using Large Language Models](https://doi.org/10.1007/978-3-031-82007-6_20) | AMAI Workshop @ MICCAI' 24
 
 ### Multimodal Representation Learning
 
-**Through 2023**
+**Through 2024**
 - [MedFuse: Multi-modal fusion with clinical time-series data and chest X-ray images](https://proceedings.mlr.press/v182/hayat22a.html) | MLHC' 22
 - [Learning Missing Modal Electronic Health Records with Unified Multi-modal Data Embedding and Modality-Aware Attention](https://proceedings.mlr.press/v219/lee23a.html) | MLHC' 23
-
-**2024**
 - [From Basic to Extra Features: Hypergraph Transformer Pretrain-then-Finetuning for Balanced Clinical Predictions on EHR](https://proceedings.mlr.press/v248/xu24a.html) | CHIL' 24
 - [FlexCare: Leveraging Cross-Task Synergy for Flexible Multimodal Healthcare Prediction](https://doi.org/10.1145/3637528.3671974) | KDD' 24
 - [MEDFuse: Multimodal EHR Data Fusion with Masked Lab-Test Modeling and Large Language Models](https://doi.org/10.1145/3627673.3679962) | CIKM' 24
@@ -119,7 +111,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Toward a Natural Language Interface for EHRs
 
-**Through 2023**
+**Through 2024**
 - [Toward a Natural Language Interface for EHR Questions](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4525248/) | AMIA' 15
 - [Annotating Logical Forms for EHR Questions](https://aclanthology.org/L16-1598/) | LREC' 16
 - [A Semantic Parsing Method for Mapping Clinical Questions to Logical Forms](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977685/) | AMIA' 17
@@ -144,8 +136,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 - [Adapted large language models can outperform medical experts in clinical text summarization](https://doi.org/10.1038/s41591-024-02855-5) | Nature Medicine, 2024
 - [Question Answering for Electronic Health Records: Scoping Review of Datasets and Models](https://doi.org/10.2196/53636) | JMIR, 2024
 - [EHRXQA: A Multi-Modal Question Answering Dataset for Electronic Health Records with Chest X-ray Images](https://proceedings.neurips.cc/paper_files/paper/2023/hash/0c007ebef1d11fd48da6ce4f54687db6-Abstract-Datasets_and_Benchmarks.html) | NeurIPS Datasets and Benchmarks' 23 | [Code](https://github.com/baeseongsu/ehrxqa) | [PhysioNet](https://physionet.org/content/ehrxqa/1.0.0/)
-
-**2024**
 - [EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records](https://aclanthology.org/2024.emnlp-main.1245/) | EMNLP' 24 | [Code](https://github.com/wshi83/EhrAgent)
 - [EHRNoteQA: An LLM Benchmark for Real-World Clinical Practice Using Discharge Summaries](https://proceedings.neurips.cc/paper_files/paper/2024/hash/e15c4afff22f12c4986c1fcb4e941e03-Abstract-Datasets_and_Benchmarks_Track.html) | NeurIPS Datasets and Benchmarks' 24 | [Code](https://github.com/ji-youn-kim/ehrnoteqa) | [PhysioNet](https://physionet.org/content/ehr-notes-qa-llms/1.0.0/)
 - [A dataset and benchmark for hospital course summarization with adapted large language models](https://doi.org/10.1093/jamia/ocae312) | JAMIA, 2025
@@ -154,12 +144,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Reviews and Perspectives
 
-**Through 2023**
+**Through 2024**
 - [The digital scribe](https://www.nature.com/articles/s41746-018-0066-9) | npj Digital Medicine, 2018
 - [Challenges of developing a digital scribe to reduce clinical documentation burden](https://www.nature.com/articles/s41746-019-0190-1) | npj Digital Medicine, 2019
 - [The digital scribe in clinical practice: a scoping review and research agenda](https://www.nature.com/articles/s41746-021-00432-5) | npj Digital Medicine, 2021
-
-**2024**
 - [The Utility and Implications of Ambient Scribes in Primary Care](https://ai.jmir.org/2024/1/e57673/) | JMIR AI, 2024
 
 **2025**
@@ -172,14 +160,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Dialogue-to-Note Generation
 
-**Through 2023**
+**Through 2024**
 - [Towards an Automated SOAP Note: Classifying Utterances from Medical Conversations](https://proceedings.mlr.press/v126/schloss20a.html) | MLHC' 20
 - [Towards Automating Medical Scribing: Clinic Visit Dialogue2Note Sentence Alignment and Snippet Summarization](https://aclanthology.org/2021.nlpmc-1.2/) | NLP-MC Workshop' 21
 - [Generating SOAP Notes from Doctor-Patient Conversations Using Modular Summarization Techniques](https://aclanthology.org/2021.acl-long.384/) | ACL-IJCNLP' 21
 - [User-Driven Research of Medical Note Generation Software](https://aclanthology.org/2022.naacl-main.29/) | NAACL' 22
 - [An Empirical Study of Clinical Note Generation from Doctor-Patient Encounters](https://aclanthology.org/2023.eacl-main.168/) | EACL' 23
-
-**2024**
 - [Exploring Robustness in Doctor-Patient Conversation Summarization: An Analysis of Out-of-Domain SOAP Notes](https://aclanthology.org/2024.clinicalnlp-1.1/) | ClinicalNLP' 24
 
 **2025**
@@ -191,7 +177,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Datasets and Benchmarks
 
-**Through 2023**
+**Through 2024**
 - [PriMock57: A Dataset Of Primary Care Mock Consultations](https://aclanthology.org/2022.acl-short.65/) | ACL' 22
 - [Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation](https://www.nature.com/articles/s41597-023-02487-3) | Scientific Data, 2023
 - [Overview of the MEDIQA-Chat 2023 Shared Tasks on the Summarization & Generation of Doctor-Patient Conversations](https://aclanthology.org/2023.clinicalnlp-1.52/) | ClinicalNLP' 23
@@ -201,7 +187,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Ambient Scribe Deployment and Evaluation
 
-**2024**
+**Through 2024**
 - [The association between use of ambient voice technology documentation during primary care patient encounters, documentation burden, and provider burnout](https://academic.oup.com/fampra/article/41/2/86/7261607) | Family Practice, 2024
 - [The impact of nuance DAX ambient listening AI documentation: a cohort study](https://doi.org/10.1093/jamia/ocae022) | JAMIA, 2024
 - [Use of an ambient artificial intelligence tool to improve quality of clinical documentation](https://doi.org/10.1016/j.fhj.2024.100157) | Future Healthcare Journal, 2024
@@ -240,11 +226,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Fact Checking
 
-**Through 2023**
+**Through 2024**
 - [Explainable Automated Fact-Checking for Public Health Claims](https://aclanthology.org/2020.emnlp-main.623/) | EMNLP' 20 | [Code](https://github.com/neemakot/Health-Fact-Checking)
 - [Evidence-based Fact-Checking of Health-related Claims](https://aclanthology.org/2021.findings-emnlp.297/) | Findings of EMNLP' 21 | [Code](https://github.com/sarrouti/healthver)
-
-**2024**
 - [HealthFC: Verifying Health Claims with Evidence-Based Medical Fact-Checking](https://aclanthology.org/2024.lrec-main.709/) | LREC-COLING' 24 | [Code](https://github.com/jvladika/HealthFC)
 - [DOSSIER: Fact Checking in Electronic Health Records while Preserving Patient Privacy](https://proceedings.mlr.press/v252/zhang24a.html) | MLHC' 24 | [Code](https://github.com/amazon-science/DOSSIER)
 - [EHRCon: Dataset for Checking Consistency between Unstructured Notes and Structured Tables in Electronic Health Records](https://proceedings.neurips.cc/paper_files/paper/2024/hash/a291dad965af9bc2e39ffeb2ca1c6dc0-Abstract-Datasets_and_Benchmarks_Track.html) | NeurIPS Datasets and Benchmarks' 24 | [Code](https://github.com/dustn1259/EHRCon) | [PhysioNet](https://physionet.org/content/ehrcon-consistency-of-notes/1.0.1/)
@@ -257,12 +241,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Medical Imaging Datasets
 
-**Through 2023**
+**Through 2024**
 - [MIMIC-CXR-JPG, a large publicly available database of labeled chest radiographs](https://arxiv.org/abs/1901.07042) | arXiv, 2019/01
 - [MIMIC-CXR, a de-identified publicly available database of chest radiographs with free-text reports](https://www.nature.com/articles/s41597-019-0322-0) | Scientific Data, 2019
 - [Towards long-tailed, multi-label disease classification from chest X-ray: Overview of the CXR-LT challenge](https://www.sciencedirect.com/science/article/pii/S136184152400149X) | Medical Image Analysis, 2024
-
-**2024**
 - [Generalist foundation models from a multimodal dataset for 3D computed tomography](https://www.nature.com/articles/s41551-025-01599-y) | Nature Biomedical Engineering, 2026
 - [Development of a large-scale grounded vision language dataset for chest CT analysis](https://www.nature.com/articles/s41597-025-05922-9) | Scientific Data, 2025
 - [Shadow and Light: Digitally Reconstructed Radiographs for Disease Classification](https://arxiv.org/abs/2406.03688) | arXiv, 2024/06
@@ -270,14 +252,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ### Radiology Report Generation
 
-**Through 2023**
+**Through 2024**
 - [Combining Automatic Labelers and Expert Annotations for Accurate Radiology Report Labeling Using BERT](https://aclanthology.org/2020.emnlp-main.117/) | EMNLP' 20
 - [RadGraph: Extracting Clinical Entities and Relations from Radiology Reports](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/hash/c8ffe9a587b126f152ed3d89a146b445-Abstract-round1.html) | NeurIPS Datasets and Benchmarks' 21
 - [RadGraph2: Modeling Disease Progression in Radiology Reports via Hierarchical Information Extraction](https://proceedings.mlr.press/v219/khanna23a.html) | MLHC' 23
 - [Evaluating progress in automatic chest X-ray radiology report generation](https://doi.org/10.1016/j.patter.2023.100802) | Patterns, 2023
 - [Radiology-Aware Model-Based Evaluation Metric for Report Generation](https://arxiv.org/abs/2311.16764) | arXiv, 2023/11
-
-**2024**
 - [CheXagent: Towards a Foundation Model for Chest X-Ray Interpretation](https://openreview.net/forum?id=P3LOmrZWGR) | AAAI SSS Clinical FMs' 24
 - [Evaluating GPT-4V (GPT-4 with Vision) on Detection of Radiologic Findings on Chest Radiographs](https://pubs.rsna.org/doi/10.1148/radiol.233270) | Radiology, 2024
 - [LLM-RadJudge: Achieving Radiologist-Level Evaluation for X-Ray Report Generation](https://arxiv.org/abs/2404.00998) | arXiv, 2024/04
@@ -286,7 +266,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 
 ## Multimodal Large Language Models
 
-**2024**
+**Through 2024**
 - [MediConfusion: Can you trust your AI radiologist? Probing the reliability of multimodal medical foundation models](https://openreview.net/forum?id=H9UnNgdq0g) | ICLR' 25
 - [MMed-RAG: Versatile Multimodal RAG System for Medical Vision Language Models](https://openreview.net/forum?id=s5epFPdIW6) | ICLR' 25
 

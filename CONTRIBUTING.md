@@ -21,18 +21,18 @@ The README uses a rolling three-year window. For calendar year `Y`, show
 separate groups for `Y - 2`, `Y - 1`, and `Y`, and consolidate all earlier
 papers under `Through Y - 3`. Omit groups that contain no papers.
 
-For 2026, use:
+For the 2027 update, use these groups where papers are available.
 
 ```text
-**Through 2023**
-**2024**
+**Through 2024**
 **2025**
 **2026**
+**2027**
 ```
 
-At the first maintenance update in a new calendar year, advance the window. In
-2027, merge the 2024 group into `Through 2024` and retain separate groups for
-2025, 2026, and 2027.
+At the first maintenance update each calendar year, move the oldest separate
+year into the `Through` group. Add the new year's group in each section when
+its first paper is listed.
 
 ## Entry format
 
