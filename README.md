@@ -28,6 +28,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the curation and year-grouping policy
 - [Small language models learn enhanced reasoning skills from medical textbooks](https://www.nature.com/articles/s41746-025-01653-8) | npj Digital Medicine, 2025
 - [Hippocrates: An Open-Source Framework for Advancing Large Language Models in Healthcare](https://openreview.net/forum?id=nSIEwsIT6r) | NeurIPS GenAI4Health Workshop' 24
 - [MedReadMe: A Systematic Study for Fine-grained Sentence Readability in Medical Domain](https://aclanthology.org/2024.emnlp-main.958/) | EMNLP' 24
+- [BioMed-LLaMa-3: Instruction-Efficient Fine-Tuning of Large Language Models for Improved Biomedical Language Understanding](https://link.springer.com/chapter/10.1007/978-981-96-0695-5_32) | Springer Nature Link, MIWAI 2025
 
 ## Medical Agents
 
